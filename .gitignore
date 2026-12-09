@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Raw and intermediate data
+data/
+*.parquet
+# Trained models
+models/
+# Experimental outputs
+outputs/
+# Local report materials
+report_materials/
+report_materials.zip
+output_inventory.txt
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+# IDE
+.vscode/
+.idea/
+# Credentials
+.env
+.env.*
